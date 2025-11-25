@@ -1,4 +1,7 @@
 package lab8_task_2;
 
-public class AnimalMove {
+public interface AnimalMove {
+    default void move() {
+        System.out.println(this.getClass().getSimpleName() + " is moving generally.");
+    }
 }
